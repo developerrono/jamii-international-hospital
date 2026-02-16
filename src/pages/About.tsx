@@ -24,7 +24,7 @@ const About = () => {
       {/* Hero Section */}
       <section className="py-20 bg-gradient-hero">
         <div className="container mx-auto px-4 text-center">
-          <h1 className="text-5xl font-bold text-primary-foreground mb-6">About CloudHMS</h1>
+          <h1 className="text-5xl font-bold text-primary-foreground mb-6">About TinyLabs Creation</h1>
           <p className="text-xl text-primary-foreground/90 max-w-3xl mx-auto">
             Pioneering cloud-native health technology for modern healthcare facilities
           </p>
@@ -96,7 +96,7 @@ const About = () => {
       {/* Footer */}
       <footer className="bg-card border-t border-border py-8 mt-20">
         <div className="container mx-auto px-4 text-center text-muted-foreground">
-          <p>&copy; {new Date().getFullYear()} CloudHMS by Tinylabs Solutions. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} TinyLabs Creation. All rights reserved.</p>
         </div>
       </footer>
     </div>
